@@ -74,7 +74,7 @@ export const ContactSection = () => {
                     href="tel:+11234567890"
                     className="text-muted-foreground hover:text-primary transition-colors font-semibold"
                   >
-                    +91 8368374380
+                    +91 xxxxxxxxxx
                   </a>
                 </div>
               </div>
