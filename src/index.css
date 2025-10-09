@@ -66,17 +66,12 @@
   50% { transform: translateY(-8px); }
 }
 
-.animate-float {
-  display: inline-block;
-  animation: float 1s ease-in-out infinite;
-}
-
 }
 
 @layer base {
   :root {
     /* --background: 50 100% 98%; */
-    --background: 42, 96%, 82%;
+    --background: 42, 96%, 86%;
     --foreground: 222 47% 11%;
 
     --card: 50 100% 95%;
