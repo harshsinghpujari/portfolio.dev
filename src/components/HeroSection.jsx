@@ -5,13 +5,14 @@ export const HeroSection = () => {
     <section
       id="hero"
       className="relative min-h-screen flex flex-col items-center justify-center px-4"
+      style={{ fontFamily: 'Roboto, sans-serif' }}
     >
       <div className="container max-w-4xl mx-auto text-center z-10">
         <div className="space-y-6">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-            <span className="opacity-0 animate-fade-in"> Hi, I'm</span>
-            <span className="text-primary opacity-0 animate-fade-in-delay-1">
-              {" "}
+            <span className="opacity-0 animate-fade-in"><span className="inline-block animate-float">🚀</span> Hi, I'm {" "}</span>
+            <span className="text-primary opacity-100 animate-float inline-block">
+              {"  "}
               Himanshu
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2">
@@ -20,8 +21,8 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            A full stack developer learning MERN stack and building projects to elevate my skills.
+          <p className="text-lg md:text-2xl text-muted-foreground max-2-2xl mx-auto my-10 opacity-0 animate-fade-in-delay-3" style={{ fontFamily: 'Roboto Mono, sans-serif' }}>
+            A <span className="text-primary"> Full Stack Developer</span> and a space Enthusiast passionate about building modern, scalable web applications — from intuitive frontends to robust backends.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">

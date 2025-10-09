@@ -4,28 +4,26 @@ export const AboutSection = () => {
   return (
     <section id="about" className="py-24 px-4 relative">
       {" "}
-      <div className="container mx-auto max-w-5xl">
+      <div className="container mx-auto max-w-5xl" >
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
           About <span className="text-primary"> Me</span>
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-18 items-center">
           <div className="space-y-6">
-            <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+            <h3 className="text-2xl font-semibold" style={{ fontFamily: 'Roboto Mono, sans-serif' }}>
+              Building digital experiences that feel seamless and thoughtful
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+             I’m Himanshu Singh, a passionate Full Stack Developer exploring both the creative and logical sides of web development.
+            </p>
+            <p className="text-muted-foreground">
+             I specialize in the MERN stack and Java, and enjoy working on everything from designing clean user interfaces to building efficient backend systems.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              I’m currently seeking opportunities to contribute, learn, and grow as a developer.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -50,10 +48,9 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg"> Web Development</h4>
+                  <h4 className="font-semibold text-lg" style={{ fontFamily: 'Roboto Mono, sans-serif' }}> Full Stack Development</h4>
                   <p className="text-muted-foreground">
-                    Creating responsive websites and web applications with
-                    modern frameworks.
+                   Building scalable and responsive web applications using React, Node.js, Express, and MongoDB.
                   </p>
                 </div>
               </div>
@@ -64,10 +61,9 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">UI/UX Design</h4>
+                  <h4 className="font-semibold text-lg" style={{ fontFamily: 'Roboto Mono, sans-serif' }}>UI/UX Design</h4>
                   <p className="text-muted-foreground">
-                    Designing intuitive user interfaces and seamless user
-                    experiences.
+                    Turning complex ideas into intuitive and minimal user interfaces.
                   </p>
                 </div>
               </div>
@@ -79,10 +75,9 @@ export const AboutSection = () => {
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
+                  <h4 className="font-semibold text-lg " style={{ fontFamily: 'Roboto Mono, sans-serif' }}>Continuous Learning</h4>
                   <p className="text-muted-foreground">
-                    Leading projects from conception to completion with agile
-                    methodologies.
+                    Exploring new technologies and frameworks to grow as a developer.
                   </p>
                 </div>
               </div>

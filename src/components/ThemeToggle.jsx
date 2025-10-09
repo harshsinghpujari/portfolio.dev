@@ -4,7 +4,7 @@ import {cn} from '@/lib/utils'
 
 
 export const ThemeToggle = () => {
-  const [isDarkMode,setIsDarkMode] = useState(false);
+  const [isDarkMode,setIsDarkMode] = useState(true);
 
   useEffect( () => {
 
@@ -13,9 +13,16 @@ export const ThemeToggle = () => {
     if(storedTheme === "dark"){
     setIsDarkMode(true);
     document.documentElement.classList.add("dark");}
-    else
-    localStorage.setItem("theme","light")
-    setIsDarkMode(false);
+    else {
+      setIsDarkMode(false);
+      document.documentElement.classList.remove("dark"); // Ensure no dark class
+        
+      // Initialize localStorage if no theme was found, defaulting to light
+      if (!storedTheme) {
+        localStorage.setItem("theme", "light");
+      } 
+    }
+ 
 
   } , [])
 
@@ -35,8 +42,8 @@ export const ThemeToggle = () => {
 
   return <button 
   onClick={toggleTheme}
-  className={cn("fixed max-sm:hidden top-5 right-5 z-50 p-2 rounded-full transition-colors duration-300",
-  "focus:outline-hidden "
+  className={cn("fixed max-sm:hidden top-3 right-5 z-50 p-2 rounded-full transition-colors duration-300",
+  "focus:outline-hidden"
   )}
   >
     {isDarkMode ? (

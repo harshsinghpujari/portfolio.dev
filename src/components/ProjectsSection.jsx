@@ -3,30 +3,30 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
+    title: "Movie Mania",
+    description: "A sleek movie searching app that lets user search for their movies easily and displays trending movies as well.",
     image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["React", "TailwindCSS","RESTApi","swiperjs","Redux","Gsap","MaterialUi"],
+    demoUrl: "https://moviemaniago.netlify.app/",
+    githubUrl: "https://github.com/harshsinghpujari/MovieMania",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Tour & Travel Website",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "Explore ease is a user friendly tour and travel website where user can see various travel packages and book them easily.",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
+    tags: ["HTML5","CSS3","TailwindCSS", "Javascript","React", "PHP", "MySql"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/harshsinghpujari/ExploreEase-Tour-Travel_Project",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "vtube",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
+      "a full fledged video streaming platform where user can upload and stream videos",
+    image: "/projects/project3.jpg",
+    tags: ["React", "nodejs", "expressjs","MongoDb", "Authentication","JWT", "Bcrypt"],
     demoUrl: "#",
     githubUrl: "#",
   },
@@ -47,9 +47,9 @@ export const ProjectsSection = () => {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, key) => (
+          {projects.map((project) => (
             <div
-              key={key}
+              key={project.id}
               className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
             >
               <div className="h-48 overflow-hidden">
@@ -100,7 +100,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/harshsinghpujari"
           >
             Check My Github <ArrowRight size={16} />
           </a>
